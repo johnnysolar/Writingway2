@@ -52,7 +52,7 @@
                 app.loadingMessage = 'Connecting to local AI server...';
                 app.loadingProgress = 30;
 
-                const endpoint = app.aiEndpoint || 'http://localhost:8080';
+                const endpoint = app.aiEndpoint || 'http://localhost:8472';
                 const response = await fetch(endpoint + '/health', {
                     method: 'GET',
                     signal: AbortSignal.timeout(3000) // 3 second timeout

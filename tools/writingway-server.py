@@ -27,7 +27,7 @@ from urllib.parse import parse_qs, urlparse
 
 
 HOST = "127.0.0.1"
-PORT = 8000
+PORT = 8470
 ROOT = Path(__file__).resolve().parent.parent
 PROJECTS_DIR = ROOT / "projects"
 BACKUPS_DIR = ROOT / "project-backups"

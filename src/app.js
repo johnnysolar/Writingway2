@@ -111,7 +111,7 @@ document.addEventListener('alpine:init', () => {
                                     <p style="margin:0;font-size:14px;"><strong>Why?</strong></p>
                                     <p style="margin:8px 0 0 0;font-size:13px;line-height:1.6;">
                                         start.bat ensures:<br>
-                                        • Unified project database (http://localhost:8000)<br>
+                                        • Unified project database (http://localhost:8470)<br>
                                         • Local AI server running with GPU support<br>
                                         • Fast model loading (2-3 seconds vs minutes)<br>
                                         • Proper CORS and security settings

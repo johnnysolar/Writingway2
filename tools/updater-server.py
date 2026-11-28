@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Writingway 2 Updater Server
-Listens on 127.0.0.1:8001 and handles update downloads from GitHub.
+Listens on 127.0.0.1:8471 and handles update downloads from GitHub.
 
 Endpoints:
   POST /update/download  - Download latest release zip to .update/latest.zip
@@ -19,7 +19,7 @@ from pathlib import Path
 
 # Configuration
 HOST = '127.0.0.1'
-PORT = 8001
+PORT = 8471
 REPO_OWNER = 'aomukai'
 REPO_NAME = 'Writingway2'
 BRANCH = 'main'

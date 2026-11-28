@@ -168,9 +168,9 @@ echo.
 
 REM Start llama.cpp server in background (keep window open with /k)
 REM Using -c 0 to automatically use the model's maximum context size
-start "Writingway AI Server" cmd /k "llama\llama-server.exe -m "!MODEL_PATH!" -c 0 -ngl 999 --port 8080 --host 127.0.0.1"
+start "Writingway AI Server" cmd /k "llama\llama-server.exe -m "!MODEL_PATH!" -c 0 -ngl 999 --port 8472 --host 127.0.0.1"
 
-echo [*] AI server starting on port 8080...
+echo [*] AI server starting on port 8472...
 echo [*] Waiting for AI server to initialize...
 
 REM Wait for llama server to be ready (check every second, max 30 seconds)
@@ -180,7 +180,7 @@ timeout /t 1 /nobreak >nul
 set /a counter+=1
 
 REM Try to connect to the server
-curl -s http://localhost:8080/health >nul 2>&1
+curl -s http://localhost:8472/health >nul 2>&1
 if %errorlevel% equ 0 (
     echo [OK] AI server is ready!
     goto start_web
@@ -204,7 +204,7 @@ echo.
 
 REM Start the updater server in background (minimized)
 start /min "Writingway Updater" cmd /c "python tools\updater-server.py"
-echo [OK] Updater service started on port 8001
+echo [OK] Updater service started on port 8471
 echo.
 
 echo ================================
@@ -213,7 +213,7 @@ echo ================================
 echo.
 
 REM Start Python HTTP server and open browser
-echo [*] Starting app server on port 8000...
+echo [*] Starting app server on port 8470...
 echo [*] Opening Writingway in 3 seconds...
 echo.
 echo ================================
@@ -226,9 +226,9 @@ echo  * The page will show a loading screen while AI initializes
 echo  * First startup may take 2-3 minutes for AI to load
 echo  * Keep this window open while using Writingway
 echo.
-echo Web UI: http://localhost:8000/main.html
-echo AI API: http://localhost:8080
-echo Updater: http://localhost:8001
+echo Web UI: http://localhost:8470/main.html
+echo AI API: http://localhost:8472
+echo Updater: http://localhost:8471
 echo.
 
 REM Wait 3 seconds before opening browser (gives servers time to stabilize)
@@ -242,7 +242,7 @@ echo ================================
 echo.
 
 REM Open browser
-start "" http://localhost:8000/main.html
+start "" http://localhost:8470/main.html
 
 REM Start Writingway app server (blocks here)
 python tools\writingway-server.py

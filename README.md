@@ -115,9 +115,9 @@ Writingway hides this option when the local backend is not actually available, s
 
 The launchers do a few important things for you:
 
-- Start the Writingway app server on `http://127.0.0.1:8000`
-- Start the updater service on `http://127.0.0.1:8001`
-- Start llama.cpp on `http://127.0.0.1:8080` when local GGUF mode is available
+- Start the Writingway app server on `http://127.0.0.1:8470`
+- Start the updater service on `http://127.0.0.1:8471`
+- Start llama.cpp on `http://127.0.0.1:8472` when local GGUF mode is available
 - Apply staged updates on the next start
 
 Use the launcher scripts instead of opening `main.html` directly.

@@ -13,7 +13,7 @@
         branch: 'main',
 
         // Updater service endpoint
-        updaterUrl: 'http://127.0.0.1:8001',
+        updaterUrl: 'http://127.0.0.1:8471',
 
         /**
          * Check for updates by comparing commit dates
